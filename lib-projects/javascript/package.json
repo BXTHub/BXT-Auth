@@ -1,0 +1,8 @@
+{
+  "name": "bxtauth",
+  "version": "1.2.0",
+  "type": "module",
+  "description": "BXTAuth JavaScript Library with Cloudflare DNS (1.1.1.1 / 1.0.0.1)",
+  "main": "src/bxtauth.js",
+  "exports": { ".": "./src/bxtauth.js" }
+}

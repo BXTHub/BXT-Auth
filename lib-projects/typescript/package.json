@@ -1,0 +1,7 @@
+{
+  "name": "bxtauth-ts",
+  "version": "1.2.0",
+  "description": "BXTAuth TypeScript SDK with built-in Cloudflare DNS (1.1.1.1 / 1.0.0.1)",
+  "main": "dist/bxtauth.js",
+  "types": "dist/bxtauth.d.ts"
+}

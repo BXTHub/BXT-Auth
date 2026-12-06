@@ -1,0 +1,8 @@
+{
+  "name": "bxtauth-vue",
+  "version": "1.2.0",
+  "type": "module",
+  "description": "BXTAuth Vue Library with Cloudflare DNS (1.1.1.1 / 1.0.0.1)",
+  "main": "dist/bxtauth.js",
+  "types": "dist/bxtauth.d.ts"
+}
